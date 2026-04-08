@@ -1,0 +1,26 @@
+﻿__tests__/useCases/syncTasks.test.ts(17,9): error TS2304: Cannot find name 'global'.
+__tests__/useCases/syncTasks.test.ts(31,10): error TS2304: Cannot find name 'global'.
+__tests__/useCases/syncTasks.test.ts(40,16): error TS2304: Cannot find name 'global'.
+__tests__/useCases/syncTasks.test.ts(58,16): error TS2304: Cannot find name 'global'.
+__tests__/useCases/syncTasks.test.ts(64,10): error TS2304: Cannot find name 'global'.
+src/data/database/TaskModel.ts(7,4): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(8,4): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(9,4): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(10,4): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(10,14): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(11,4): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/database/TaskModel.ts(11,14): error TS1240: Unable to resolve signature of property decorator when called as an expression.
+  Argument of type 'undefined' is not assignable to parameter of type 'Object'.
+src/data/repositories/TaskRepository.ts(4,10): error TS2305: Module '"../../domain/entities/Task"' has no exported member 'TaskEntity'.
+src/domain/repositories/ITaskRepository.ts(1,10): error TS2305: Module '"../entities/Task"' has no exported member 'TaskEntity'.
+src/domain/useCases/SyncTasksUseCase.ts(2,10): error TS2305: Module '"../entities/Task"' has no exported member 'TaskEntity'.
+src/presentation/components/AvatarView.tsx(12,33): error TS2322: Type '(ViewStyle | undefined)[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends ViewStyle | undefined>(predicate: (value: ViewStyle | undefined, index: number, array: (ViewStyle | undefined)[]) => value is S, thisArg?: any): S[]; (predicate: (value: ViewStyle | undefined, index: number, array: (ViewStyle | undefined)[]) => unknown, thisArg?: any): (ViewStyle | undefined)[]; }' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/presentation/store/slices/tasksSlice.ts(5,10): error TS2305: Module '"../../../domain/entities/Task"' has no exported member 'TaskEntity'.

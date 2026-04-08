@@ -1,0 +1,16 @@
+pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
+plugins { id("com.facebook.react.settings") }
+extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
+rootProject.name = 'TaskApp'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
+// Use relative paths to avoid drive letter issues
+include ':nozbe_watermelondb'
+project(':nozbe_watermelondb').projectDir = new File(settingsDir, '../node_modules/@nozbe/watermelondb/native/android')
+
+include ':react-native-safe-area-context'
+project(':react-native-safe-area-context').projectDir = new File(settingsDir, '../node_modules/react-native-safe-area-context/android')
+
+include ':react-native-screens'
+project(':react-native-screens').projectDir = new File(settingsDir, '../node_modules/react-native-screens/android')
